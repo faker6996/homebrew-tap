@@ -1,8 +1,8 @@
 cask "ziply" do
-  version "0.1.3"
-  sha256 "6eb07af85fec9cdc451c6e790d9360e3462f74b171347ea9784b185e133c055e"
+  version "0.1.4"
+  sha256 "22e344b4c3e06dad28b7ffddda79dfd19170521acec84f7cc369e91fdb5756f2"
 
-  url "https://github.com/faker6996/ziply/releases/download/v0.1.3/Ziply_0.1.3_universal.dmg"
+  url "https://github.com/faker6996/ziply/releases/download/v0.1.4/Ziply_0.1.4_universal.dmg"
   name "Ziply"
   desc "Cross-platform archive utility for compressing and extracting files and folders"
   homepage "https://github.com/faker6996/ziply"
