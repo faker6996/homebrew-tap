@@ -1,8 +1,8 @@
 cask "ziply" do
-  version "0.1.8"
-  sha256 "9b8288acd402202e5e3b171d7d1f903b3242188b1ea94d743fbd025db410ce4a"
+  version "0.1.9"
+  sha256 "548a229a9a557f834ec127ff09d7eebaa39d7324b6c08d4446cd8c39c3de82b2"
 
-  url "https://github.com/faker6996/ziply/releases/download/v0.1.8/Ziply_0.1.8_universal.dmg"
+  url "https://github.com/faker6996/ziply/releases/download/v0.1.9/Ziply_0.1.9_universal.dmg"
   name "Ziply"
   desc "Cross-platform archive utility for compressing and extracting files and folders"
   homepage "https://github.com/faker6996/ziply"
@@ -37,10 +37,28 @@ cask "ziply" do
   end
 
   app "Ziply.app"
-  artifact "Ziply.app/Contents/Resources/macos-services/extract-with-ziply.workflow",
-           target: "~/Library/Services/Extract with Ziply.workflow"
-  artifact "Ziply.app/Contents/Resources/macos-services/extract-here-with-ziply.workflow",
-           target: "~/Library/Services/Extract here with Ziply.workflow"
+
+  postflight do
+    services_dir = Pathname.new(File.expand_path("~/Library/Services"))
+    services_dir.mkpath
+
+    {
+      "extract-with-ziply.workflow" => "Extract with Ziply.workflow",
+      "extract-here-with-ziply.workflow" => "Extract here with Ziply.workflow",
+    }.each do |source_name, target_name|
+      source = appdir.join("Ziply.app/Contents/Resources/macos-services", source_name)
+      target = services_dir.join(target_name)
+      next unless source.exist?
+
+      FileUtils.rm_rf(target)
+      FileUtils.cp_r(source, target)
+    end
+  end
+
+  uninstall_postflight do
+    FileUtils.rm_rf(File.expand_path("~/Library/Services/Extract with Ziply.workflow"))
+    FileUtils.rm_rf(File.expand_path("~/Library/Services/Extract here with Ziply.workflow"))
+  end
 
   zap trash: [
     "~/Library/Application Support/com.tranvanbach.ziply",
