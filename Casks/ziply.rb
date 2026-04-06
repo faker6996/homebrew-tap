@@ -1,8 +1,8 @@
 cask "ziply" do
-  version "0.1.10"
-  sha256 "3ba16d5bba5130c50d05acf9512a6494854db5b981a0c43214729b71347a8113"
+  version "0.1.11"
+  sha256 "8d6c9aca17e0accc033f10eb8c4493f6db5820faddf38463b2c290ad5718d468"
 
-  url "https://github.com/faker6996/ziply/releases/download/v0.1.10/Ziply_0.1.10_universal.dmg"
+  url "https://github.com/faker6996/ziply/releases/download/v0.1.11/Ziply_0.1.11_universal.dmg"
   name "Ziply"
   desc "Cross-platform archive utility for compressing and extracting files and folders"
   homepage "https://github.com/faker6996/ziply"
@@ -27,7 +27,7 @@ cask "ziply" do
       "extract-with-ziply.workflow",
       "extract-here-with-ziply.workflow",
     ].each do |workflow_name|
-      document = resources_dir.join(workflow_name, "Contents", "document.wflow")
+      document = resources_dir.join(workflow_name, "Contents", "Resources", "document.wflow")
       next unless document.exist?
 
       document.write(
