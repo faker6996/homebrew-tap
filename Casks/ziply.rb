@@ -1,6 +1,6 @@
 cask "ziply" do
   version "0.1.0"
-  sha256 "f594580a17f1f0a6078d4b061a756d66d1ce295df9f0c0bf924bfa66adc47227"
+  sha256 "e4b4c90089e473ec6ec74f70115a0540a2ed7f3ada24299ae99118107a9d18a8"
 
   url "https://github.com/faker6996/ziply/releases/download/v0.1.0/Ziply_0.1.0_universal.dmg"
   name "Ziply"
