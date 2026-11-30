@@ -1,6 +1,6 @@
 cask "record-screen" do
   version "0.1.37"
-  sha256 "095e4949c947b3aeb6111f85f29b1da22c1b048fca321c33c8b41eb7d593af6d"
+  sha256 "11b50f9cdedec718c6f9f6840a0cc30fdeb74ea10693983e5d5ff554afcec7bf"
 
   url "https://github.com/faker6996/record-screen/releases/download/v0.1.37/Record.Screen_0.1.37_universal.dmg"
   name "Record Screen"
