@@ -1,8 +1,8 @@
 cask "record-screen" do
-  version "0.1.46"
-  sha256 "98bc74c3cd6e38a4cd544214d61809f196d2438c09caf96f2ad66b7d3de9c97a"
+  version "0.1.47"
+  sha256 "037094c2506465be7a8c22f2aec2ccb98d93855307e3cb0cb1f7839a01f15e02"
 
-  url "https://github.com/faker6996/record-screen/releases/download/v0.1.46/Record.Screen_0.1.46_universal.dmg"
+  url "https://github.com/faker6996/record-screen/releases/download/v0.1.47/Record.Screen_0.1.47_universal.dmg"
   name "Record Screen"
   desc "Desktop screen recorder with launcher, HUD, and shortcut-driven capture"
   homepage "https://github.com/faker6996/record-screen"
